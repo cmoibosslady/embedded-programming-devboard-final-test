@@ -43,7 +43,7 @@ make
 ```
 
 **Warning**     
-Without the devboard, the firmware cannot be properly tested.   
+Without the devboard, the firmware will be difficult to test.   
     
 To clean build:
 ```bash
